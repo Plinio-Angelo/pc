@@ -1,0 +1,6 @@
+import qrcode
+
+link = input("Digite o link do arquivo: ")
+img = qrcode.make(link)
+img.save("qr.png")
+print("QR Code gerado com sucesso")
